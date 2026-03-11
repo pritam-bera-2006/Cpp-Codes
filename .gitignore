@@ -1,0 +1,62 @@
+# Ignore build artifacts
+build/
+bin/
+out/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+cmake_install.cmake
+cmake-build-*/
+
+# Object and binary files
+*.o
+*.obj
+*.lo
+*.la
+*.al
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+a.out
+
+# Debug and profiling
+*.dSYM/
+*.prof
+*.gcno
+*.gcda
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln
+*.vcxproj*
+
+# macOS
+.DS_Store
+
+# Logs, temp files, backups
+*.log
+*.tmp
+*.swp
+*~
+*.bak
+*.orig
+
+# Coverage
+.coverage
+coverage/
+
+# Misc
+core
+core.*
+tags
+ctags
+
+# Ignore common distribution/build folders
+dist/
+build-*/
